@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ольга Павлова — Мастер маникюра | Старый Оскол, мкр-н Степной</title>
+  <script src="https://tailwindcss.com"></script>
+  <link rel="preconnect" href="https://googleapis.com">
+  <link rel="preconnect" href="https://gstatic.com" crossorigin>
+  <link href="https://googleapis.com" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+          },
+          colors: {
+            cream: '#FAF7F4',
+            blush: '#F3E7E1',
+            rose: '#C87D74',
+            roseDark: '#A85F56',
+            charcoal: '#24201E',
+            muted: '#6E6560',
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    html { scroll-behavior: smooth; }
+    body { background-color: #FAF7F4; color: #24201E; }
+  </style>
+</head>
+<body class="font-sans antialiased selection:bg-rose/20 selection:text-charcoal">
+
+  <!-- Шапка -->
+  <header class="sticky top-0 z-40 bg-cream/90 backdrop-blur-md border-b border-charcoal/10">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-20 flex items-center justify-between gap-4">
+      <a href="#" class="flex flex-col">
+        <span class="font-serif text-2xl sm:text-3xl font-semibold tracking-tight text-charcoal leading-none">
+          Ольга Павлова
+        </span>
+        <span class="text-xs text-muted mt-1 tracking-wide">
+          Мастер маникюра • Старый Оскол
+        </span>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-charcoal/80">
+        <a href="#advantages" class="hover:text-rose transition">Преимущества</a>
+        <a href="#prices" class="hover:text-rose transition">Прайс-лист</a>
+        <a href="#portfolio" class="hover:text-rose transition">Портфолио</a>
+        <a href="#reviews" class="hover:text-rose transition">Отзывы</a>
+        <a href="#contacts" class="hover:text-rose transition">Контакты</a>
+      </nav>
+
+      <div class="flex items-center gap-3">
+        <a href="tel:+79045342906" class="hidden sm:inline-flex items-center gap-1.5 text-sm font-semibold text-charcoal hover:text-rose transition">
+          8 (904) 534-29-06
+        </a>
+        <a href="#booking" class="bg-rose hover:bg-roseDark text-white text-sm font-medium px-4 py-2.5 rounded-full transition shadow-sm">
+          Записаться
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Главный экран -->
+  <section class="relative overflow-hidden pt-10 pb-16 sm:pt-16 sm:pb-24">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 grid lg:grid-cols-12 gap-10 items-center">
+      <div class="lg:col-span-7 space-y-6">
+        <div class="inline-flex items-center gap-2 bg-blush border border-rose/25 text-charcoal px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium">
+          <span class="w-2 h-2 rounded-full bg-rose"></span>
+          г. Старый Оскол • мкр-н Степной
+        </div>
+
+        <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-semibold text-charcoal leading-[1.1]">
+          Безупречный маникюр с опытом <span class="italic text-rose">около 20 лет</span>
+        </h1>
+
+        <p class="text-base sm:text-lg text-muted max-w-xl leading-relaxed">
+          Здравствуйте! Я — <strong class="text-charcoal font-semibold">Ольга Павлова</strong>. Создаю аккуратный, стойкий и безопасный маникюр, который бережёт здоровье ваших ногтей и радует до 4 недель без сколов и отслоек.
+        </p>
+
+        <div class="flex flex-wrap items-center gap-4 pt-2">
+          <a href="#booking" class="bg-charcoal hover:bg-charcoal/90 text-white font-medium px-7 py-3.5 rounded-full transition shadow-md">
+            Записаться онлайн
+          </a>
+          <a href="https://vk.ru/sysoevaolganail" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 bg-white hover:bg-blush/60 border border-charcoal/15 text-charcoal font-medium px-6 py-3.5 rounded-full transition">
+            <span>Работы во ВКонтакте →</span>
+          </a>
+        </div>
+
+        <div class="grid grid-cols-3 gap-4 pt-6 border-t border-charcoal/10 max-w-lg">
+          <div>
+            <div class="font-serif text-3xl sm:text-4xl font-bold text-rose">~20 лет</div>
+            <div class="text-xs sm:text-sm text-muted mt-1">практического стажа</div>
+          </div>
+          <div>
+            <div class="font-serif text-3xl sm:text-4xl font-bold text-charcoal">100%</div>
+            <div class="text-xs sm:text-sm text-muted mt-1">стерильность по СанПиН</div>
+          </div>
+          <div>
+            <div class="font-serif text-3xl sm:text-4xl font-bold text-charcoal">3–4 нед.</div>
+            <div class="text-xs sm:text-sm text-muted mt-1">стойкость покрытия</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="lg:col-span-5">
+        <div class="relative bg-blush rounded-3xl p-4 sm:p-6 border border-rose/20 shadow-lg">
+          <div class="aspect-[4/5] rounded-2xl overflow-hidden bg-white relative">
+            <img
+              src="https://unsplash.com"
+              alt="Эстетичный нюдовый маникюр"
+              class="w-full h-full object-cover"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-charcoal/65 via-transparent to-transparent"></div>
+            <div class="absolute bottom-5 left-5 right-5 text-white">
+              <p class="font-serif text-2xl font-medium">Индивидуальный подход</p>
+              <p class="text-xs text-white/85 mt-1">Подбор базы и укрепления под тип вашей ногтевой пластины</p>
+            </div>
+          </div>
+
+          <div class="mt-4 flex items-center justify-between bg-white rounded-2xl px-4 py-3 border border-charcoal/5">
+            <div>
+              <div class="text-xs text-muted">Прямая связь с мастером</div>
+              <a href="tel:+79045342906" class="text-sm sm:text-base font-bold text-charcoal hover:text-rose transition">
+                8 (904) 534-29-06
+              </a>
+            </div>
+            <a href="tel:+79045342906" class="bg-rose/10 text-rose hover:bg-rose hover:text-white text-xs font-semibold px-3.5 py-2 rounded-full transition">
+              Позвонить
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Преимущества -->
+  <section id="advantages" class="py-16 bg-white border-y border-charcoal/5">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <span class="text-xs uppercase tracking-widest text-rose font-semibold">Почему выбирают меня</span>
+        <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-charcoal mt-2">
+          Опыт, безопасность и забота о ваших руках
+        </h2>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div class="bg-cream p-6 rounded-2xl border border-charcoal/5">
+          <div class="w-11 h-11 rounded-xl bg-rose/15 text-rose flex items-center justify-center font-serif text-xl font-bold mb-4">20</div>
+          <h3 class="font-semibold text-lg text-charcoal mb-2">Стаж около 20 лет</h3>
+          <p class="text-sm text-muted leading-relaxed">
+            Огромный опыт работы со сложными, тонкими и влажными ногтями. Знаю, как добиться идеальной носки без пропилов.
+          </p>
+        </div>
+
+        <div class="bg-cream p-6 rounded-2xl border border-charcoal/5">
+          <div class="w-11 h-11 rounded-xl bg-rose/15 text-rose flex items-center justify-center font-bold mb-4">✓</div>
+          <h3 class="font-semibold text-lg text-charcoal mb-2">Трёхэтапная стерилизация</h3>
+          <p class="text-sm text-muted leading-relaxed">
+            Инструменты проходят дезинфекцию, ПСО и сухожар. Крафт-пакет вскрывается строго при вас, расходники — одноразовые.
+          </p>
+        </div>
+
+        <div class="bg-cream p-6 rounded-2xl border border-charcoal/5">
+          <div class="w-11 h-11 rounded-xl bg-rose/15 text-rose flex items-center justify-center font-bold mb-4">✦</div>
+          <h3 class="font-semibold text-lg text-charcoal mb-2">Качественные материалы</h3>
+          <p class="text-sm text-muted leading-relaxed">
+            Работаю на проверенных гипоаллергенных базах, гелях и палитре из более чем 150 актуальных оттенков.
+          </p>
+        </div>
+
+        <div class="bg-cream p-6 rounded-2xl border border-charcoal/5">
+          <div class="w-11 h-11 rounded-xl bg-rose/15 text-rose flex items-center justify-center font-bold mb-4">♥</div>
+          <h3 class="font-semibold text-lg text-charcoal mb-2">Удобно в мкр-не Степной</h3>
+          <p class="text-sm text-muted leading-relaxed">
+            Уютный кабинет в микрорайоне Степной (Старый Оскол). Комфортная атмосфера, чай, кофе и запись без очередей.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Прайс-лист -->
+  <section id="prices" class="py-16 sm:py-20">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6">
+      <div class="text-center mb-10">
+        <span class="text-xs uppercase tracking-widest text-rose font-semibold">Услуги и стоимость</span>
+        <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-charcoal mt-2">Прайс-лист</h2>
+        <p class="text-sm text-muted mt-2">Ориентировочная стоимость услуг — точный расчёт зависит от длины и дизайна</p>
+      </div>
+
+      <div class="flex flex-wrap justify-center gap-2 mb-8">
+        <button data-category="all" class="filter-btn bg-charcoal text-white text-xs sm:text-sm font-medium px-4 py-2 rounded-full transition">Все услуги</button>
