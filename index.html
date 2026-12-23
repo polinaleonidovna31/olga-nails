@@ -1,157 +1,149 @@
 <!DOCTYPE html>
 <html lang="ru">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Ольга Павлова — Мастер маникюра | Старый Оскол</title>
-  <script src="https://tailwindcss.com"></script>
-  <link href="https://googleapis.com" rel="stylesheet">
-  <style>
-    html { scroll-behavior: smooth; }
-    body { font-family: 'Inter', sans-serif; background: #FAF7F4; color: #24201E; }
-    h1, h2, h3, .serif { font-family: 'Cormorant Garamond', serif; }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ольга Павлова — Мастер маникюра | Старый Оскол</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:system-ui,-apple-system,sans-serif;background:#FAF7F4;color:#24201E;line-height:1.5}
+h1,h2,h3,.serif{font-family:Georgia,serif}
+a{text-decoration:none;color:inherit}
+.wrap{max-width:960px;margin:0 auto;padding:0 20px}
+header{background:#FAF7F4;border-bottom:1px solid #e5ddd7;position:sticky;top:0;z-index:10}
+.nav{display:flex;justify-content:space-between;align-items:center;height:68px}
+.btn{display:inline-block;padding:11px 22px;border-radius:50px;font-weight:600;font-size:14px;cursor:pointer;border:0}
+.btn-rose{background:#C87D74;color:#fff}
+.btn-dark{background:#24201E;color:#fff}
+.btn-out{background:#fff;border:1px solid #d5cbc4}
+.hero{padding:48px 0;display:grid;grid-template-columns:1.2fr 1fr;gap:32px;align-items:center}
+.badge{display:inline-block;background:#F3E7E1;padding:6px 14px;border-radius:50px;font-size:13px;margin-bottom:14px}
+h1{font-size:40px;line-height:1.15;margin-bottom:16px}
+h1 span{color:#C87D74;font-style:italic}
+.card-pink{background:#F3E7E1;padding:24px;border-radius:24px}
+.art{background:linear-gradient(135deg,#e8cfc6,#d9a79c);padding:32px 20px;border-radius:18px;text-align:center;margin-bottom:14px}
+.white-box{background:#fff;padding:14px 18px;border-radius:16px;display:flex;justify-content:space-between;align-items:center}
+.sec-w{background:#fff;padding:52px 0;border-top:1px solid #eee;border-bottom:1px solid #eee}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:28px}
+.card{background:#FAF7F4;padding:22px;border-radius:18px}
+.price-box{max-width:720px;margin:28px auto 0;background:#fff;border-radius:22px;padding:8px 24px;border:1px solid #e5ddd7}
+.row{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:16px 0;border-bottom:1px solid #eee}
+.row:last-child{border:0}
+.val{font-weight:700;color:#C87D74;font-size:17px;white-space:nowrap}
+.dark-sec{background:#24201E;color:#fff;padding:56px 0}
+.book-grid{display:grid;grid-template-columns:1fr 1.2fr;gap:32px}
+.info{background:rgba(255,255,255,.08);padding:14px 18px;border-radius:14px;margin-bottom:10px;font-size:14px}
+.form-box{background:#fff;color:#24201E;padding:28px;border-radius:22px}
+input,select{width:100%;padding:12px;border-radius:10px;border:1px solid #ccc;margin-bottom:12px;font-size:14px}
+.ok{display:none;margin-top:14px;padding:14px;background:#F3E7E1;border-radius:12px;font-size:14px}
+footer{background:#1b1817;color:#aaa;text-align:center;padding:20px;font-size:13px}
+@media(max-width:768px){.hero,.grid3,.book-grid{grid-template-columns:1fr}h1{font-size:32px}}
+</style>
 </head>
-<body class="antialiased">
-
-  <header class="sticky top-0 z-40 bg-[#FAF7F4]/95 backdrop-blur border-b border-black/10">
-    <div class="max-w-5xl mx-auto px-4 h-16 flex items-center justify-between">
-      <div>
-        <div class="serif text-2xl font-bold leading-none">Ольга Павлова</div>
-        <div class="text-xs text-[#6E6560]">Мастер маникюра • Старый Оскол</div>
-      </div>
-      <div class="flex items-center gap-4">
-        <a href="tel:+79045342906" class="hidden sm:inline text-sm font-semibold hover:text-[#C87D74]">8 (904) 534-29-06</a>
-        <a href="#booking" class="bg-[#C87D74] hover:bg-[#A85F56] text-white text-sm font-medium px-4 py-2 rounded-full">Записаться</a>
-      </div>
+<body>
+<header>
+  <div class="wrap nav">
+    <div><div class="serif" style="font-size:23px;font-weight:700">Ольга Павлова</div><div style="font-size:12px;color:#6E6560">Мастер маникюра • Старый Оскол</div></div>
+    <div style="display:flex;align-items:center;gap:14px">
+      <a href="tel:+79045342906" style="font-weight:600;font-size:14px">8 (904) 534-29-06</a>
+      <a href="#book" class="btn btn-rose">Записаться</a>
     </div>
-  </header>
+  </div>
+</header>
 
-  <section class="max-w-5xl mx-auto px-4 py-12 sm:py-16 grid md:grid-cols-12 gap-8 items-center">
-    <div class="md:col-span-7 space-y-5">
-      <span class="inline-block bg-[#F3E7E1] text-[#24201E] px-3.5 py-1 rounded-full text-xs font-medium">
-        г. Старый Оскол • микрорайон Степной
-      </span>
-      <h1 class="text-4xl sm:text-5xl font-bold leading-tight">
-        Безупречный маникюр с опытом <span class="text-[#C87D74] italic">около 20 лет</span>
-      </h1>
-      <p class="text-[#6E6560] text-base leading-relaxed">
-        Здравствуйте! Я — <strong class="text-[#24201E]">Ольга Павлова</strong>. Делаю аккуратный, стойкий и безопасный маникюр, который бережёт здоровье ваших ногтей и держится до 4 недель без отслоек.
-      </p>
-      <div class="flex flex-wrap gap-3 pt-1">
-        <a href="#booking" class="bg-[#24201E] text-white px-6 py-3 rounded-full text-sm font-medium hover:opacity-90">Записаться онлайн</a>
-        <a href="https://vk.ru" target="_blank" class="bg-white border border-black/15 px-6 py-3 rounded-full text-sm font-medium hover:bg-[#F3E7E1]">Работы во ВКонтакте →</a>
-      </div>
-      <div class="grid grid-cols-3 gap-4 pt-5 border-t border-black/10">
-        <div><div class="serif text-3xl font-bold text-[#C87D74]">~20 лет</div><div class="text-xs text-[#6E6560]">опыта работы</div></div>
-        <div><div class="serif text-3xl font-bold">100%</div><div class="text-xs text-[#6E6560]">стерильность</div></div>
-        <div><div class="serif text-3xl font-bold">3–4 нед.</div><div class="text-xs text-[#6E6560]">стойкость</div></div>
-      </div>
+<section class="wrap hero">
+  <div>
+    <div class="badge">г. Старый Оскол • мкр-н Степной</div>
+    <h1>Безупречный маникюр с опытом <span>около 20 лет</span></h1>
+    <p style="color:#6E6560;margin-bottom:22px">Здравствуйте! Я — <strong>Ольга Павлова</strong>. Создаю аккуратный, стойкий и безопасный маникюр, который бережёт здоровье ногтей и держится до 4 недель без отслоек.</p>
+    <div style="display:flex;flex-wrap:wrap;gap:10px;margin-bottom:24px">
+      <a href="#book" class="btn btn-dark">Записаться онлайн</a>
+      <a href="https://vk.ru" target="_blank" class="btn btn-out">Работы во ВКонтакте →</a>
     </div>
-    <div class="md:col-span-5 bg-[#F3E7E1] p-4 rounded-3xl">
-      <img src="https://unsplash.com" alt="Маникюр" class="w-full aspect-[4/5] object-cover rounded-2xl">
-      <div class="mt-3 bg-white rounded-2xl p-3 flex items-center justify-between">
-        <div>
-          <div class="text-xs text-[#6E6560]">Телефон для записи</div>
-          <a href="tel:+79045342906" class="font-bold text-sm">8 (904) 534-29-06</a>
-        </div>
-        <a href="tel:+79045342906" class="bg-[#C87D74] text-white text-xs px-3.5 py-2 rounded-full">Позвонить</a>
-      </div>
+    <div style="display:flex;gap:28px;border-top:1px solid #e5ddd7;padding-top:16px">
+      <div><strong class="serif" style="font-size:24px;color:#C87D74">~20 лет</strong><div style="font-size:12px;color:#6E6560">стажа</div></div>
+      <div><strong class="serif" style="font-size:24px">100%</strong><div style="font-size:12px;color:#6E6560">стерильность</div></div>
+      <div><strong class="serif" style="font-size:24px">3–4 нед.</strong><div style="font-size:12px;color:#6E6560">стойкость</div></div>
     </div>
-  </section>
-
-  <section class="bg-white py-12 border-y border-black/5">
-    <div class="max-w-5xl mx-auto px-4 grid sm:grid-cols-3 gap-6">
-      <div class="bg-[#FAF7F4] p-5 rounded-2xl">
-        <h3 class="text-xl font-bold mb-1">Опыт около 20 лет</h3>
-        <p class="text-sm text-[#6E6560]">Работаю с любыми, даже самыми тонкими и сложными ногтями без пропилов.</p>
-      </div>
-      <div class="bg-[#FAF7F4] p-5 rounded-2xl">
-        <h3 class="text-xl font-bold mb-1">Полная стерильность</h3>
-        <p class="text-sm text-[#6E6560]">Дезинфекция, сухожар, вскрытие крафт-пакета при вас и одноразовые расходники.</p>
-      </div>
-      <div class="bg-[#FAF7F4] p-5 rounded-2xl">
-        <h3 class="text-xl font-bold mb-1">мкр-н Степной</h3>
-        <p class="text-sm text-[#6E6560]">Удобное расположение в Старом Осколе, уютный кабинет и запись без очередей.</p>
-      </div>
+  </div>
+  <div class="card-pink">
+    <div class="art"><div style="font-size:36px">💅</div><h3 class="serif" style="font-size:24px;margin:8px 0">Индивидуальный подход</h3><p style="font-size:14px">Бережная обработка и идеальный блик для ваших рук</p></div>
+    <div class="white-box">
+      <div><div style="font-size:12px;color:#6E6560">Прямая связь</div><a href="tel:+79045342906" style="font-weight:700">8 (904) 534-29-06</a></div>
+      <a href="tel:+79045342906" class="btn btn-rose" style="padding:8px 16px;font-size:13px">Позвонить</a>
     </div>
-  </section>
+  </div>
+</section>
 
-  <section id="prices" class="max-w-3xl mx-auto px-4 py-14">
-    <h2 class="text-3xl sm:text-4xl font-bold text-center mb-8">Прайс-лист</h2>
-    <div class="bg-white rounded-3xl p-6 shadow-sm border border-black/10 divide-y divide-black/10">
-      <div class="py-3.5 flex justify-between gap-4">
-        <div><div class="font-semibold">Комбинированный маникюр без покрытия</div><div class="text-xs text-[#6E6560]">Обработка кутикулы, форма, уходовое масло</div></div>
-        <div class="font-bold shrink-0">от 800 ₽</div>
-      </div>
-      <div class="py-3.5 flex justify-between gap-4">
-        <div><div class="font-semibold">Маникюр + выравнивание + покрытие гель-лак</div><div class="text-xs text-[#6E6560]">Включая снятие старого покрытия</div></div>
-        <div class="font-bold text-[#C87D74] shrink-0">от 1 400 ₽</div>
-      </div>
-      <div class="py-3.5 flex justify-between gap-4">
-        <div><div class="font-semibold">Маникюр + укрепление гелем / полигелем</div><div class="text-xs text-[#6E6560]">Для тонких и ослабленных ногтей</div></div>
-        <div class="font-bold shrink-0">от 1 600 ₽</div>
-      </div>
-      <div class="py-3.5 flex justify-between gap-4">
-        <div><div class="font-semibold">Наращивание ногтей + маникюр + покрытие</div><div class="text-xs text-[#6E6560]">Любая длина и форма</div></div>
-        <div class="font-bold shrink-0">от 2 000 ₽</div>
-      </div>
-      <div class="py-3.5 flex justify-between gap-4">
-        <div><div class="font-semibold">Коррекция нарощенных ногтей</div><div class="text-xs text-[#6E6560]">Обновление архитектуры и покрытие</div></div>
-        <div class="font-bold shrink-0">от 1 700 ₽</div>
-      </div>
-      <div class="py-3.5 flex justify-between gap-4">
-        <div><div class="font-semibold">Френч / втирка / кошачий глаз</div><div class="text-xs text-[#6E6560]">Дизайн на все ногти</div></div>
-        <div class="font-bold shrink-0">+ 300 ₽</div>
-      </div>
+<section class="sec-w">
+  <div class="wrap">
+    <h2 style="text-align:center;font-size:32px">Почему выбирают меня</h2>
+    <div class="grid3">
+      <div class="card"><h3 style="margin-bottom:6px">Опыт около 20 лет</h3><p style="font-size:14px;color:#6E6560">Работаю с любыми, даже самыми тонкими и сложными ногтями без пропилов.</p></div>
+      <div class="card"><h3 style="margin-bottom:6px">Полная стерильность</h3><p style="font-size:14px;color:#6E6560">Дезинфекция, сухожар, вскрытие крафт-пакета при вас, одноразовые расходники.</p></div>
+      <div class="card"><h3 style="margin-bottom:6px">мкр-н Степной</h3><p style="font-size:14px;color:#6E6560">Удобное расположение в Старом Осколе, уютный кабинет и запись без очередей.</p></div>
     </div>
-  </section>
+  </div>
+</section>
 
-  <section class="bg-[#F3E7E1]/60 py-14 border-y border-black/5">
-    <div class="max-w-5xl mx-auto px-4">
-      <div class="flex flex-wrap items-center justify-between gap-4 mb-8">
-        <h2 class="text-3xl sm:text-4xl font-bold">Примеры работ</h2>
-        <a href="https://vk.ru" target="_blank" class="text-sm font-semibold text-[#C87D74] underline">Больше фото во ВКонтакте →</a>
-      </div>
-      <div class="grid sm:grid-cols-3 gap-5">
-        <div class="bg-white rounded-2xl overflow-hidden shadow-sm">
-          <img src="https://unsplash.com" alt="Нюд" class="w-full aspect-square object-cover">
-          <div class="p-3.5 font-semibold text-sm">Нежный нюд и укрепление</div>
-        </div>
-        <div class="bg-white rounded-2xl overflow-hidden shadow-sm">
-          <img src="https://unsplash.com" alt="Глянец" class="w-full aspect-square object-cover">
-          <div class="p-3.5 font-semibold text-sm">Классический глянец</div>
-        </div>
-        <div class="bg-white rounded-2xl overflow-hidden shadow-sm">
-          <img src="https://unsplash.com" alt="Френч" class="w-full aspect-square object-cover">
-          <div class="p-3.5 font-semibold text-sm">Утончённый френч</div>
-        </div>
-      </div>
+<section style="padding:52px 0">
+  <div class="wrap">
+    <h2 style="text-align:center;font-size:32px">Прайс-лист</h2>
+    <div class="price-box">
+      <div class="row"><div><strong>Комбинированный маникюр без покрытия</strong><div style="font-size:13px;color:#6E6560">Обработка кутикулы, форма, уходовое масло</div></div><div class="val">от 800 ₽</div></div>
+      <div class="row"><div><strong>Маникюр + выравнивание + покрытие гель-лак</strong><div style="font-size:13px;color:#6E6560">Включая снятие старого покрытия</div></div><div class="val">от 1 400 ₽</div></div>
+      <div class="row"><div><strong>Маникюр + укрепление гелем / полигелем</strong><div style="font-size:13px;color:#6E6560">Для тонких и ослабленных ногтей</div></div><div class="val">от 1 600 ₽</div></div>
+      <div class="row"><div><strong>Наращивание ногтей + маникюр + покрытие</strong><div style="font-size:13px;color:#6E6560">Любая длина и форма</div></div><div class="val">от 2 000 ₽</div></div>
+      <div class="row"><div><strong>Коррекция нарощенных ногтей</strong><div style="font-size:13px;color:#6E6560">Обновление архитектуры и покрытие</div></div><div class="val">от 1 700 ₽</div></div>
+      <div class="row"><div><strong>Френч / втирка / кошачий глаз</strong><div style="font-size:13px;color:#6E6560">Дизайн на все ногти</div></div><div class="val">+ 300 ₽</div></div>
     </div>
-  </section>
+    <div class="card-pink" style="max-width:720px;margin:28px auto 0;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:14px">
+      <div><strong>Свежие фото работ — во ВКонтакте</strong><div style="font-size:13px;color:#6E6560">Смотрите актуальное портфолио на странице мастера</div></div>
+      <a href="https://vk.ru" target="_blank" class="btn btn-dark">Открыть ВКонтакте</a>
+    </div>
+  </div>
+</section>
 
-  <section id="booking" class="bg-[#24201E] text-white py-14">
-    <div class="max-w-5xl mx-auto px-4 grid md:grid-cols-12 gap-8 items-start">
-      <div class="md:col-span-5 space-y-4">
-        <h2 class="text-3xl sm:text-4xl font-bold">Контакты и запись</h2>
-        <p class="text-sm text-white/75">Оставьте заявку в форме или свяжитесь напрямую:</p>
-        <div class="bg-white/10 p-4 rounded-2xl space-y-2 text-sm">
-          <div><span class="text-white/60">Мастер:</span> Ольга Павлова (стаж ~20 лет)</div>
-          <div><span class="text-white/60">Адрес:</span> г. Старый Оскол, мкр-н Степной</div>
-          <div><span class="text-white/60">Телефон:</span> <a href="tel:+79045342906" class="text-[#C87D74] font-bold">8 (904) 534-29-06</a></div>
-          <div><span class="text-white/60">ВКонтакте:</span> <a href="https://vk.ru" target="_blank" class="underline">vk.ru/sysoevaolganail</a></div>
-        </div>
-      </div>
+<section id="book" class="dark-sec">
+  <div class="wrap book-grid">
+    <div>
+      <h2 style="font-size:32px;margin-bottom:12px">Контакты и запись</h2>
+      <p style="font-size:14px;color:#ccc;margin-bottom:20px">Оставьте заявку в форме или свяжитесь напрямую:</p>
+      <div class="info"><div style="font-size:12px;color:#aaa">Мастер</div>Ольга Павлова (стаж около 20 лет)</div>
+      <div class="info"><div style="font-size:12px;color:#aaa">Адрес</div>г. Старый Оскол, микрорайон Степной</div>
+      <div class="info"><div style="font-size:12px;color:#aaa">Телефон</div><a href="tel:+79045342906" style="color:#C87D74;font-weight:700;font-size:17px">8 (904) 534-29-06</a></div>
+      <div class="info"><div style="font-size:12px;color:#aaa">ВКонтакте</div><a href="https://vk.ru" target="_blank" style="text-decoration:underline">vk.ru/sysoevaolganail</a></div>
+    </div>
+    <div class="form-box">
+      <h3 style="font-size:26px;margin-bottom:14px">Онлайн-запись</h3>
+      <form id="f">
+        <input id="n" required placeholder="Ваше имя">
+        <input id="p" required placeholder="Ваш телефон (+7...)">
+        <select id="s">
+          <option>Маникюр + покрытие гель-лак (от 1 400 ₽)</option>
+          <option>Маникюр + укрепление гелем (от 1 600 ₽)</option>
+          <option>Наращивание ногтей (от 2 000 ₽)</option>
+          <option>Коррекция нарощенных ногтей (от 1 700 ₽)</option>
+          <option>Комби-маникюр без покрытия (от 800 ₽)</option>
+        </select>
+        <input id="d" type="date">
+        <button type="submit" class="btn btn-rose" style="width:100%">Записаться</button>
+      </form>
+      <div id="ok" class="ok"></div>
+    </div>
+  </div>
+</section>
 
-      <div class="md:col-span-7 bg-white text-[#24201E] p-6 sm:p-8 rounded-3xl">
-        <h3 class="text-2xl font-bold mb-4">Онлайн-запись</h3>
-        <form id="booking-form" class="space-y-3.5">
-          <input type="text" id="cname" required placeholder="Ваше имя" class="w-full px-4 py-2.5 rounded-xl border border-black/15 text-sm">
-          <input type="tel" id="cphone" required placeholder="Ваш телефон (+7...)" class="w-full px-4 py-2.5 rounded-xl border border-black/15 text-sm">
-          <select id="cservice" class="w-full px-4 py-2.5 rounded-xl border border-black/15 text-sm bg-white">
-            <option>Маникюр + покрытие гель-лак (от 1 400 ₽)</option>
-            <option>Маникюр + укрепление гелем (от 1 600 ₽)</option>
-            <option>Наращивание ногтей (от 2 000 ₽)</option>
-            <option>Коррекция нарощенных ногтей (от 1 700 ₽)</option>
-            <option>Комби-маникюр без покрытия (от 800 ₽)</option>
-          </select>
+<footer>© 2026 Ольга Павлова — Мастер маникюра • г. Старый Оскол, мкр-н Степной • 8 (904) 534-29-06</footer>
+
+<script>
+document.getElementById('f').onsubmit=function(e){
+  e.preventDefault();
+  var box=document.getElementById('ok');
+  box.innerHTML='<strong>Спасибо, '+document.getElementById('n').value+'!</strong> Заявка на «'+document.getElementById('s').value+'» (тел. '+document.getElementById('p').value+') принята. Для быстрого подтверждения позвоните: <a href="tel:+79045342906" style="text-decoration:underline;font-weight:700">8 (904) 534-29-06</a>';
+  box.style.display='block';
+  this.reset();
+};
+</script>
+</body>
+</html>
